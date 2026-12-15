@@ -28,7 +28,7 @@
     "@ihrz:registry": "https://npm.pkg.github.com"
   },
   "author": "iHorizon Team",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/ihrz/discord-rebackup/issues"
   },

@@ -9,6 +9,8 @@
 
 Discord RE-Backup is a robust Node.js module designed for effortless management of Discord server backups.
 
+It is a fork of [discord-backup](https://github.com/Androz2091/discord-backup) by Androz2091, under the MIT licence: see [LICENSE](LICENSE).
+
 - Create unlimited backups in under 10 seconds!
 - Restore messages, even with webhooks!
 - Restore everything possible, including channels, roles, permissions, bans, emojis, name, icon, and more!
